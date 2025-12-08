@@ -6,7 +6,7 @@
     "ghcr.io/devcontainers/features/python:1": {},
     "ghcr.io/devcontainers/features/github-cli:1": {}
   },
-  "forwardPorts": [6080],
+  "forwardPorts": [6080, 6443],
   "onCreateCommand": {
     "apt": "sudo apt update && sudo apt install -y libsdl2-dev",
     "pebble-tool": "curl -LsSf https://astral.sh/uv/install.sh | sh && uv tool install pebble-tool && pebble sdk install latest"
