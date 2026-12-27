@@ -11,6 +11,8 @@
     "apt": "sudo apt update && sudo apt install -y libsdl2-dev",
     "pebble-tool": "curl -LsSf https://astral.sh/uv/install.sh | sh && uv tool install pebble-tool --python 3.13 && pebble sdk install latest"
   },
+  "waitFor": "updateContentCommand",
+  "updateContentCommand": "file=.vscode/c_cpp_properties.json; if [ ! -L .vscode ] && [ ! -L \"$file\" ] && [ ! -e \"$file\" ]; then mkdir -p .vscode && cp -n ../.devcontainer/c_cpp_properties.json \"$file\"; fi",
   "customizations": {
     "vscode": {
       "extensions": [
