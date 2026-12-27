@@ -31,7 +31,8 @@
     }
   },
 
-  "workspaceFolder": "/workspaces/codespaces-pebble/myfirstproject",
+  "workspaceFolder": "/workspaces/${localWorkspaceFolderBasename}/myfirstproject",
+  "postCreateCommand": "node scripts/uuid.cjs",
   "containerEnv": {
     "LOCALWORKSPACEFOLDERBASENAME": "${localWorkspaceFolderBasename}",
     "LOCALWORKSPACEFOLDER": "${localWorkspaceFolder}",

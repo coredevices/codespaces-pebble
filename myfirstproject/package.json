@@ -4,6 +4,9 @@
   "version": "1.0.0",
   "keywords": ["pebble-app"],
   "private": true,
+  "scripts": {
+    "regenerate-uuid": "node scripts/uuid.cjs --regenerate"
+  },
   "dependencies": {},
   "pebble": {
     "displayName": "myfirstproject",
