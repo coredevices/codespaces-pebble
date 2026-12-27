@@ -1,0 +1,12 @@
+{
+  "configurations": [
+    {
+      "name": "Linux",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "${env:HOME}/.pebble-sdk/SDKs/current/sdk-core/pebble/basalt/include"
+      ]
+    }
+  ],
+  "version": 4
+}
